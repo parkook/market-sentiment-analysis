@@ -71,8 +71,8 @@ The project follows a standard data analysis pipeline:
 
 5. **Visual Analytics**
 
-   * Compare market performance against public search interest.
-
+   * Compare private datasets and live API market data against public search interest and broader market trends.
+   
 6. **Rolling Average Modelling**
 
    * Apply smoothing techniques to reveal long-term patterns.
